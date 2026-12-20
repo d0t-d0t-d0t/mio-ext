@@ -1,0 +1,52 @@
+[
+  {
+    "id": "animeunity",
+    "name": "AnimeUnity",
+    "version": "1.0.0",
+    "description": "Italian anime source ported from Aniyomi's AnimeUnity extension (returns HLS stream links).",
+    "author": "YourName",
+    "icon": "https://www.animeunity.so/favicon.ico",
+    "type": "torrent",
+    "accuracy": "High",
+    "nsfw": false,
+    "main": "./sources/animeunity.js",
+    "update": "https://raw.githubusercontent.com/<your-username>/<your-repo>/main/index.json",
+    "settings": [
+      {
+        "key": "preferredLanguage",
+        "name": "Preferred Language",
+        "description": "Prioritize this audio/subtitle language when multiple videos exist.",
+        "type": "select",
+        "default": "ITA",
+        "options": [
+          { "label": "Italiano", "value": "ITA" },
+          { "label": "Giapponese", "value": "JPN" },
+          { "label": "Inglese", "value": "ENG" },
+          { "label": "Cinese", "value": "CHN" },
+          { "label": "Coreano", "value": "KOR" }
+        ]
+      },
+      {
+        "key": "preferredQuality",
+        "name": "Preferred Quality",
+        "description": "Sort this resolution to the top of the results.",
+        "type": "select",
+        "default": "1080",
+        "options": [
+          { "label": "1080p", "value": "1080" },
+          { "label": "720p", "value": "720" },
+          { "label": "480p", "value": "480" },
+          { "label": "360p", "value": "360" },
+          { "label": "240p", "value": "240" }
+        ]
+      },
+      {
+        "key": "strictMatching",
+        "name": "Strict Title Matching",
+        "description": "Only return results when the AnimeUnity title exactly matches one of the queried titles.",
+        "type": "boolean",
+        "default": false
+      }
+    ]
+  }
+]
