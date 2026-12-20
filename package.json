@@ -1,0 +1,8 @@
+{
+  "name": "shiru-animeunity-extension",
+  "version": "1.0.0",
+  "description": "AnimeUnity source extension for Shiru",
+  "type": "module",
+  "main": "sources/animeunity.js",
+  "license": "GPL-3.0-only"
+}
