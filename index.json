@@ -5,12 +5,12 @@
     "version": "1.0.0",
     "description": "Italian anime source ported from Aniyomi's AnimeUnity extension (returns HLS stream links).",
     "author": "YourName",
-    "icon": "https://www.animeunity.so/favicon.ico",
+    "icon": "https://www.animeunity.cv/favicon.ico",
     "type": "torrent",
     "accuracy": "High",
     "nsfw": false,
     "main": "./sources/animeunity.js",
-    "update": "https://raw.githubusercontent.com/<your-username>/<your-repo>/main/index.json",
+    "update": "https://raw.githubusercontent.com/d0t-d0t-d0t/mio-ext/main/index.json",
     "settings": [
       {
         "key": "preferredLanguage",
