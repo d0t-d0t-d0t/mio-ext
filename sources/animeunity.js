@@ -5,7 +5,7 @@ const TOKEN_REGEX = /'token':\s*'([\w-]+)'/
 const CAN_PLAY_FHD_REGEX = /canPlayFHD\s*=\s*(true|false)/
 
 export default new class AnimeUnitySource {
-  url = 'https://animeunity.cx'
+  url = 'https://animeunity.cv'
 
   /** @type {Record<string, any>} */
   settings = {}
@@ -16,7 +16,7 @@ export default new class AnimeUnitySource {
     if (!/^https?:\/\//i.test(raw)) raw = `https://${raw}`
     raw = raw.replace(/\/+$/, '')
     // Match AnimeUnityPlugin.normalizeSiteUrl: strip www. on animeunity.cx
-    return raw.replace(/^https?:\/\/www\.animeunity\.cx$/i, 'https://animeunity.cx')
+    return raw.replace(/^https?:\/\/www\.animeunity\.cv$/i, 'https://animeunity.cv')
   }
 
   get #apiHeaders() {
